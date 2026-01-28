@@ -1,0 +1,1 @@
+Projects for the Basics of AI in Python Course
